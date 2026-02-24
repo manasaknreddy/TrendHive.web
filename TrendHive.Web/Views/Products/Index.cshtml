@@ -1,0 +1,22 @@
+﻿@model IEnumerable<TrendHive.Web.Models.Product>
+
+<table class="table">
+    <tr>
+        <th>Name</th>
+        <th>Price</th>
+        <th>Stock</th>
+        <th>Trending</th>
+        <th>New Arrival</th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.ProductName</td>
+            <td>@item.ProductPrice</td>
+            <td>@item.StockQuantity</td>
+            <td>@item.IsTrending</td>
+            <td>@item.IsNewArrival</td>
+        </tr>
+    }
+</table>

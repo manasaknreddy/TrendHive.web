@@ -1,0 +1,134 @@
+﻿.admin-wrapper {
+    padding: 40px;
+    background: #f4f6f9;
+}
+
+/* MAIN LAYOUT */
+.product-layout {
+    display: flex;
+    gap: 40px;
+}
+
+/* IMAGE PANEL */
+.image-panel {
+    width: 30%;
+    background: #cccccc41;
+    padding: 20px;
+    border-radius: 10px;
+}
+/* PAGE TITLE CENTER */
+.product-title {
+    text-align: center;
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+/* SUCCESS MESSAGE BELOW TITLE */
+.success-message {
+    text-align: center;
+    color: green;
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+
+.image-preview-box {
+    width: 100%;
+    height: 260px;
+    border: 2px dashed #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+    margin: 15px 0;
+}
+
+    .image-preview-box img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+
+.file-input {
+    width: 100%;
+}
+
+/* DETAILS PANEL */
+.details-panel {
+    width: 70%;
+    background: #cccccc41;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+/* GRID - TWO FIELDS PER ROW */
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.full {
+    grid-column: span 2;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+}
+
+/* INPUT SIZE */
+.form-control {
+    height: 45px;
+    padding: 10px;
+    width: 100%;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+/* DESCRIPTION */
+.description-box {
+    height: 100px !important;
+    resize: none;
+}
+
+/* CHECKBOX ROW */
+.checkbox-wrapper {
+    display: flex;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* BUTTONS */
+.action-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.add-btn,
+.back-btn {
+    padding: 12px 25px;
+    border-radius: 6px;
+    background: #b97878;
+    color: #fff;
+    border: none;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+input[type="number"] {
+    width: 98%;
+}
+
+.full-width {
+    grid-column: span 2;
+}

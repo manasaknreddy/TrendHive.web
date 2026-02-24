@@ -1,0 +1,85 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewBag.Title - MySite</title>
+
+    <link href="~/lib/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="~/css/site.css" rel="stylesheet" />
+
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+
+
+    <script src="~/lib/jquery/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js"></script>
+
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+
+            <!-- LOGO -->
+            <div class="logo">
+                <a href="@Url.Action("Index", "Home")">
+                    <img src="~/images/Logo.png" alt="TrendHive Logo" class="site-logo" />
+                </a>
+            </div>
+
+
+            <!-- HAMBURGER -->
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <!-- NAV -->
+            <nav id="navMenu" class="nav-menu">
+                <ul>
+                    <li><a href="@Url.Action("Index", "Home")">Home</a></li>
+                    <li><a href="@Url.Action("Index", "Collection")">Collections</a></li>
+                 @*    <li><a href="@Url.Action("NewArrivals", "Products")">New Arrivals</a></li> *@
+                    <li>
+                        <a href="@Url.Action("Index", "Home")#newArrivalsSection">
+                            New Arrivals
+                        </a>
+                    </li>
+                    <li><a href="@Url.Action("Index", "Home")#AboutSection">About</a></li>
+                  @*   <li><a href="@Url.Action("Contact", "Home")">Contact</a></li> *@
+
+                    <li class="nav-cart">
+                        <a href="@Url.Action("Index", "Cart")">
+                            <img src="~/images/cartlogo.png" class="cart-icon-img" />
+                        </a>
+                    </li>
+
+
+                    <li class="nav-search">
+                        <input type="text" id="searchInput" placeholder="Search..." />
+                    </li>
+
+                    <!-- CART ICON -->
+                    @* <li class="nav-cart">
+                        <a href="@Url.Action("Index", "Cart")">
+                            <span class="cart-icon">🛒</span>
+                        </a>
+                    </li> *@
+
+                </ul>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="container mt-5 pt-5">
+        @RenderBody()
+    </main>
+
+</body>
+</html>

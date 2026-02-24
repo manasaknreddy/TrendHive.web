@@ -1,0 +1,89 @@
+﻿@model IEnumerable<TrendHive.Web.Models.Product>
+
+<link rel="stylesheet" href="~/collection/css/collection.css" />
+
+<div class="collection-page">
+
+    <!-- LEFT FILTER SECTION -->
+    <div class="filter-section">
+
+        <h4>Filters</h4>
+
+        <div class="filter-item">
+            <p>Price</p>
+        </div>
+
+        <div class="filter-item">
+            <p>Available From</p>
+        </div>
+
+        <div class="filter-item">
+            <p>Stock</p>
+        </div>
+
+    </div>
+
+    <!-- RIGHT PRODUCT SECTION -->
+    <div class="product-section">
+
+        <div id="cartOverlay" class="cart-overlay">
+            <div class="cart-message">
+                Product Added To Cart 🛒
+            </div>
+        </div>
+
+        <h2 class="collection-title">
+            Our Latest Collection
+        </h2>
+
+        <div class="product-grid">
+
+            @foreach (var product in Model)
+            {
+                <div class="product-card">
+
+                    <div class="product-img-wrapper">
+
+                        <!-- IMAGE -->
+                        <img src="@product.ImageUrl" class="product-img" />
+
+                        <!-- HEART -->
+                        <div class="wishlist"
+                             onclick="toggleWishlist(this)">
+                            ❤
+                        </div>
+
+                        <!-- ADD TO CART (BOTTOM HOVER) -->
+                        <div class="hover-overlay">
+                            <button class="add-cart-btn" data-id="@product.ProductId">
+                                Add To Cart 🛒
+                            </button>
+
+
+                        </div>
+                       
+
+                    </div>
+
+                    <div class="product-info">
+                        <h4>@product.ProductName</h4>
+                        <p>₹ @product.ProductPrice</p>
+                    </div>
+
+                </div>
+            }
+
+        </div>
+
+    </div>
+
+</div>
+
+<form id="cartForm">
+    @Html.AntiForgeryToken()
+</form>
+
+
+<link rel="stylesheet" href="~/collection/css/collection.css" />
+
+<script src="~/collection/js/collection.js"></script>

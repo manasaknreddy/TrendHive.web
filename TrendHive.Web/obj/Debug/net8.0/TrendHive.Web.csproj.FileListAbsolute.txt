@@ -1,0 +1,759 @@
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\appsettings.Development.json
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\appsettings.json
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\TrendHive.Web.staticwebassets.runtime.json
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\TrendHive.Web.staticwebassets.endpoints.json
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\TrendHive.Web.exe
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\TrendHive.Web.deps.json
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\TrendHive.Web.runtimeconfig.json
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\TrendHive.Web.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\TrendHive.Web.pdb
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Azure.Core.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Azure.Identity.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Humanizer.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.Build.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.Build.Framework.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.Elfie.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.Features.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.Scripting.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.DiaSymReader.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.DotNet.Scaffolding.Shared.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.NET.StringTools.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\dotnet-aspnet-codegenerator-design.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\NuGet.Common.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\NuGet.Configuration.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\NuGet.DependencyResolver.Core.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\NuGet.Frameworks.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\NuGet.LibraryModel.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\NuGet.Packaging.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\NuGet.ProjectModel.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\NuGet.Protocol.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\NuGet.Versioning.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\System.CodeDom.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\System.Memory.Data.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\af\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\ar\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\az\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\bg\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\bn-BD\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\cs\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\da\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\de\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\el\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\es\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\fa\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\fi-FI\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\fr\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\fr-BE\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\he\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\hr\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\hu\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\hy\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\id\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\is\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\it\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\ja\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\ko-KR\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\ku\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\lv\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\ms-MY\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\mt\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\nb\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\nb-NO\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\nl\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\pl\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\pt\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\ro\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\ru\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\sk\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\sl\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\sr\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\sr-Latn\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\sv\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\th-TH\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\tr\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\uk\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\uz-Cyrl-UZ\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\uz-Latn-UZ\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\vi\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\zh-CN\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\zh-Hans\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\zh-Hant\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\MyPractice\TrendHive.Web\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\MyPractice\TrendHive.Web\obj\Debug\net8.0\TrendHive.Web.csproj.AssemblyReference.cache
+D:\MyPractice\TrendHive.Web\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\MyPractice\TrendHive.Web\obj\Debug\net8.0\TrendHive.Web.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyPractice\TrendHive.Web\obj\Debug\net8.0\TrendHive.Web.AssemblyInfoInputs.cache
+D:\MyPractice\TrendHive.Web\obj\Debug\net8.0\TrendHive.Web.AssemblyInfo.cs
+D:\MyPractice\TrendHive.Web\obj\Debug\net8.0\TrendHive.Web.csproj.CoreCompileInputs.cache
+D:\MyPractice\TrendHive.Web\obj\Debug\net8.0\TrendHive.Web.MvcApplicationPartsAssemblyInfo.cache
+D:\MyPractice\TrendHive.Web\obj\Debug\net8.0\TrendHive.Web.RazorAssemblyInfo.cache
+D:\MyPractice\TrendHive.Web\obj\Debug\net8.0\TrendHive.Web.RazorAssemblyInfo.cs
+D:\MyPractice\TrendHive.Web\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\MyPractice\TrendHive.Web\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\MyPractice\TrendHive.Web\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\MyPractice\TrendHive.Web\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\MyPractice\TrendHive.Web\obj\Debug\net8.0\scopedcss\bundle\TrendHive.Web.styles.css
+D:\MyPractice\TrendHive.Web\obj\Debug\net8.0\scopedcss\projectbundle\TrendHive.Web.bundle.scp.css
+D:\MyPractice\TrendHive.Web\obj\Debug\net8.0\staticwebassets.build.json
+D:\MyPractice\TrendHive.Web\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\MyPractice\TrendHive.Web\obj\Debug\net8.0\staticwebassets.development.json
+D:\MyPractice\TrendHive.Web\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\MyPractice\TrendHive.Web\obj\Debug\net8.0\TrendHiv.771A1F58.Up2Date
+D:\MyPractice\TrendHive.Web\obj\Debug\net8.0\TrendHive.Web.dll
+D:\MyPractice\TrendHive.Web\obj\Debug\net8.0\refint\TrendHive.Web.dll
+D:\MyPractice\TrendHive.Web\obj\Debug\net8.0\TrendHive.Web.pdb
+D:\MyPractice\TrendHive.Web\obj\Debug\net8.0\TrendHive.Web.genruntimeconfig.cache
+D:\MyPractice\TrendHive.Web\obj\Debug\net8.0\ref\TrendHive.Web.dll
+D:\MyPractice\TrendHive.Web\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\appsettings.Development.json
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\appsettings.json
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\TrendHive.Web.staticwebassets.runtime.json
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\TrendHive.Web.staticwebassets.endpoints.json
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\TrendHive.Web.exe
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\TrendHive.Web.deps.json
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\TrendHive.Web.runtimeconfig.json
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\TrendHive.Web.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\TrendHive.Web.pdb
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Azure.Core.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Azure.Identity.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Humanizer.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.Build.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.Build.Framework.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.CodeAnalysis.Elfie.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.CodeAnalysis.Features.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.CodeAnalysis.Scripting.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.DiaSymReader.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.DotNet.Scaffolding.Shared.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.NET.StringTools.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\dotnet-aspnet-codegenerator-design.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\NuGet.Common.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\NuGet.Configuration.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\NuGet.DependencyResolver.Core.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\NuGet.Frameworks.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\NuGet.LibraryModel.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\NuGet.Packaging.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\NuGet.ProjectModel.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\NuGet.Protocol.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\NuGet.Versioning.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\System.CodeDom.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\System.Memory.Data.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\af\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\ar\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\az\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\bg\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\bn-BD\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\cs\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\da\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\de\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\el\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\es\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\fa\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\fi-FI\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\fr\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\fr-BE\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\he\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\hr\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\hu\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\hy\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\id\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\is\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\it\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\ja\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\ko-KR\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\ku\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\lv\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\ms-MY\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\mt\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\nb\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\nb-NO\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\nl\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\pl\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\pt\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\ro\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\ru\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\sk\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\sl\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\sr\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\sr-Latn\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\sv\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\th-TH\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\tr\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\uk\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\uz-Cyrl-UZ\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\uz-Latn-UZ\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\vi\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\zh-CN\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\zh-Hans\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\zh-Hant\Humanizer.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\MyPractice\TrendHive.Web - Copy\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\MyPractice\TrendHive.Web - Copy\obj\Debug\net8.0\TrendHive.Web.csproj.AssemblyReference.cache
+D:\MyPractice\TrendHive.Web - Copy\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\MyPractice\TrendHive.Web - Copy\obj\Debug\net8.0\TrendHive.Web.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyPractice\TrendHive.Web - Copy\obj\Debug\net8.0\TrendHive.Web.AssemblyInfoInputs.cache
+D:\MyPractice\TrendHive.Web - Copy\obj\Debug\net8.0\TrendHive.Web.AssemblyInfo.cs
+D:\MyPractice\TrendHive.Web - Copy\obj\Debug\net8.0\TrendHive.Web.csproj.CoreCompileInputs.cache
+D:\MyPractice\TrendHive.Web - Copy\obj\Debug\net8.0\TrendHive.Web.MvcApplicationPartsAssemblyInfo.cache
+D:\MyPractice\TrendHive.Web - Copy\obj\Debug\net8.0\TrendHive.Web.RazorAssemblyInfo.cache
+D:\MyPractice\TrendHive.Web - Copy\obj\Debug\net8.0\TrendHive.Web.RazorAssemblyInfo.cs
+D:\MyPractice\TrendHive.Web - Copy\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\MyPractice\TrendHive.Web - Copy\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\MyPractice\TrendHive.Web - Copy\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\MyPractice\TrendHive.Web - Copy\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\MyPractice\TrendHive.Web - Copy\obj\Debug\net8.0\scopedcss\bundle\TrendHive.Web.styles.css
+D:\MyPractice\TrendHive.Web - Copy\obj\Debug\net8.0\scopedcss\projectbundle\TrendHive.Web.bundle.scp.css
+D:\MyPractice\TrendHive.Web - Copy\obj\Debug\net8.0\staticwebassets.build.json
+D:\MyPractice\TrendHive.Web - Copy\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\MyPractice\TrendHive.Web - Copy\obj\Debug\net8.0\staticwebassets.development.json
+D:\MyPractice\TrendHive.Web - Copy\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\MyPractice\TrendHive.Web - Copy\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\MyPractice\TrendHive.Web - Copy\obj\Debug\net8.0\TrendHiv.771A1F58.Up2Date
+D:\MyPractice\TrendHive.Web - Copy\obj\Debug\net8.0\TrendHive.Web.dll
+D:\MyPractice\TrendHive.Web - Copy\obj\Debug\net8.0\refint\TrendHive.Web.dll
+D:\MyPractice\TrendHive.Web - Copy\obj\Debug\net8.0\TrendHive.Web.pdb
+D:\MyPractice\TrendHive.Web - Copy\obj\Debug\net8.0\TrendHive.Web.genruntimeconfig.cache
+D:\MyPractice\TrendHive.Web - Copy\obj\Debug\net8.0\ref\TrendHive.Web.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\appsettings.Development.json
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\appsettings.json
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\TrendHive.Web.staticwebassets.runtime.json
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\TrendHive.Web.staticwebassets.endpoints.json
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\TrendHive.Web.exe
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\TrendHive.Web.deps.json
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\TrendHive.Web.runtimeconfig.json
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\TrendHive.Web.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\TrendHive.Web.pdb
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Azure.Core.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Azure.Identity.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Humanizer.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.AspNetCore.Razor.Language.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.Build.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.Build.Framework.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.AnalyzerUtilities.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Features.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.Elfie.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.Features.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.Razor.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.Scripting.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.DiaSymReader.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.DotNet.Scaffolding.Shared.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.NET.StringTools.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\dotnet-aspnet-codegenerator-design.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\Newtonsoft.Json.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\NuGet.Common.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\NuGet.Configuration.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\NuGet.DependencyResolver.Core.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\NuGet.Frameworks.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\NuGet.LibraryModel.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\NuGet.Packaging.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\NuGet.ProjectModel.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\NuGet.Protocol.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\NuGet.Versioning.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\System.CodeDom.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\System.Memory.Data.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\System.Reflection.MetadataLoadContext.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\af\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\ar\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\az\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\bg\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\bn-BD\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\cs\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\da\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\de\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\el\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\es\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\fa\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\fi-FI\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\fr\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\fr-BE\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\he\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\hr\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\hu\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\hy\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\id\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\is\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\it\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\ja\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\ko-KR\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\ku\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\lv\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\ms-MY\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\mt\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\nb\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\nb-NO\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\nl\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\pl\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\pt\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\ro\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\ru\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\sk\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\sl\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\sr\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\sr-Latn\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\sv\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\th-TH\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\tr\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\uk\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\uz-Cyrl-UZ\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\uz-Latn-UZ\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\vi\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\zh-CN\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\zh-Hans\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\zh-Hant\Humanizer.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Features.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Features.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Scripting.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\obj\Debug\net8.0\TrendHive.Web.csproj.AssemblyReference.cache
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\obj\Debug\net8.0\TrendHive.Web.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\obj\Debug\net8.0\TrendHive.Web.AssemblyInfoInputs.cache
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\obj\Debug\net8.0\TrendHive.Web.AssemblyInfo.cs
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\obj\Debug\net8.0\TrendHive.Web.csproj.CoreCompileInputs.cache
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\obj\Debug\net8.0\TrendHive.Web.MvcApplicationPartsAssemblyInfo.cache
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\obj\Debug\net8.0\TrendHive.Web.RazorAssemblyInfo.cache
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\obj\Debug\net8.0\TrendHive.Web.RazorAssemblyInfo.cs
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\obj\Debug\net8.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\obj\Debug\net8.0\scopedcss\bundle\TrendHive.Web.styles.css
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\obj\Debug\net8.0\scopedcss\projectbundle\TrendHive.Web.bundle.scp.css
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\obj\Debug\net8.0\staticwebassets.build.json
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\obj\Debug\net8.0\staticwebassets.development.json
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\obj\Debug\net8.0\TrendHiv.771A1F58.Up2Date
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\obj\Debug\net8.0\TrendHive.Web.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\obj\Debug\net8.0\refint\TrendHive.Web.dll
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\obj\Debug\net8.0\TrendHive.Web.pdb
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\obj\Debug\net8.0\TrendHive.Web.genruntimeconfig.cache
+D:\MyPractice\TrendHivegitcode\TrendHive.Web\obj\Debug\net8.0\ref\TrendHive.Web.dll

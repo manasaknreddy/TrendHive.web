@@ -1,0 +1,116 @@
+﻿@model List<TrendHive.Web.Models.Cart>
+
+<link rel="stylesheet" href="~/cart/cart.css" />
+
+<div class="cart-wrapper">
+
+    <!-- HEADER -->
+    <div class="cart-header">
+        <h1>My Cart</h1>
+
+       
+        <a asp-controller="Home"
+           asp-action="Index"
+           class="continue-btn">
+            ←  Continue shopping
+        </a>
+    </div>
+
+
+    <!-- TABLE HEAD -->
+    <div class="cart-headings">
+        <p>PRODUCT</p>
+        <p>PRICE</p>
+        <p>QTY</p>
+        <p>TOTAL</p>
+        <p></p>
+    </div>
+
+    <!-- CART ITEMS -->
+    @foreach (var item in Model)
+    {
+        <div class="cart-row">
+
+            <!-- PRODUCT -->
+            <div class="cart-product">
+                <img src="@item.ImageUrl" />
+
+                <div>
+                    <h4>@item.ProductName</h4>
+                    <small>#@item.ProductId</small>
+                </div>
+            </div>
+
+            <!-- PRICE -->
+            <div class="cart-price">
+                ₹ @item.Price
+            </div>
+
+            <!-- QTY -->
+            <div class="cart-qty">
+
+                <a href="/Cart/DecreaseQty/@item.CartId">-</a>
+
+                <span>@item.Quantity</span>
+
+                <a href="/Cart/IncreaseQty/@item.CartId">+</a>
+
+            </div>
+
+            <!-- TOTAL -->
+            <div class="cart-total">
+                ₹ @(item.Price* item.Quantity)
+            </div>
+
+            <!-- DELETE -->
+            <div class="cart-remove">
+                <a href="/Cart/Delete/@item.CartId">×</a>
+            </div>
+
+        </div>
+    }
+
+    <!-- SHIPPING + TOTAL -->
+    <div class="shipping-box">
+
+        <div class="shipping-left">
+
+            <h4>Choose shipping mode:</h4>
+
+            <label>
+                <input type="radio" name="ship" checked />
+                Store pickup (In 20 min) -
+                <b>FREE</b>
+            </label>
+
+            <label>
+                <input type="radio" name="ship" />
+                Delivery at home (2–4 days) - ₹99
+            </label>
+
+        </div>
+
+        <div class="shipping-right">
+
+            @{
+                decimal subtotal = Model.Sum(x => x.Price * x.Quantity);
+            }
+
+            <p>Subtotal: ₹ @subtotal</p>
+            <p>Shipping: Free</p>
+
+            <h3>Total: ₹ @subtotal</h3>
+
+            <button class="checkout-btn">
+                Checkout ₹ @subtotal
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<link rel="stylesheet" href="~/cart/css/cart.css" />
+
+<script src="~/cart/js/cart.js"></script>
